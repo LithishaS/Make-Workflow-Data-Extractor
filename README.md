@@ -1,4 +1,4 @@
-# 🔒 MAKE WORKFLOW DATA EXTRACTOR 
+# 🔒 MAKE.COM WORKFLOW DATA EXTRACTOR 
 
 A Python-based AI security assessment tool developed to retrieve, analyze, and assess AI-enabled workflows built on **Make.com**.
 
