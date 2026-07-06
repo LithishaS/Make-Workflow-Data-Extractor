@@ -194,4 +194,15 @@ The assessment detects risks such as:
 <img width="1280" height="551" alt="IT Helpdesk Agent" src="https://github.com/user-attachments/assets/a4b9c802-33af-4983-abac-0d658a1cc317" />
 
 ---
+## ⚙️ Configuration
+
+Before running the project, update the following configuration values in `fetch_data.py`:
+
+```python
+MAKE_API_TOKEN = "YOUR_MAKE_API_TOKEN"
+SCENARIO_ID = "YOUR_SCENARIO_ID"
+```
+Replace the placeholders with your own Make.com credentials.
+
+---
 
